@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Finances Perso</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A2A2D"/><stop offset="1" stop-color="#080808"/></linearGradient>
+    <radialGradient id="glow" cx=".28" cy=".2" r=".8"><stop offset="0" stop-color="#C9A76A" stop-opacity=".22"/><stop offset="1" stop-color="#C9A76A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="300" y1="250" x2="720" y2="780"><stop offset="0" stop-color="#E6D3A8"/><stop offset=".55" stop-color="#C9A76A"/><stop offset="1" stop-color="#9C8250"/></linearGradient>
+  </defs>
+  <!-- Fond plein cadre : iOS applique lui-même le masque aux coins arrondis -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <!-- Anneau : pièce / cercle patrimonial -->
+  <circle cx="512" cy="512" r="330" fill="none" stroke="url(#gold)" stroke-width="14" opacity=".55"/>
+  <!-- Monogramme F à trait épais uniforme (lisible dès 40 px) -->
+  <path transform="translate(-14 21)" d="M700 290H400V740M400 515H630" fill="none" stroke="url(#gold)" stroke-width="96"/>
+</svg>
